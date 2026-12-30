@@ -1,0 +1,16 @@
+{
+  "name": "芭蕾術語隨身書",
+  "short_name": "芭蕾術語",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdfb",
+  "theme_color": "#fffdfb",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
